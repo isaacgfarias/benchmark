@@ -1,0 +1,12 @@
+[project]
+name = "legacy-benchmark"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "scikit-learn==0.24.2",
+    "auto-sklearn==0.15.0",
+    "pandas==1.5.3",
+    "numpy==1.23.5"
+]
